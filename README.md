@@ -388,7 +388,7 @@ De forma opcional, las decisiones de arquitectura se registran como ADR (Archite
 Estado actual del repositorio:
 
 - Repositorio inicializado.
-- Contrato y workplan en elaboración.
+- Contrato y workplan definidos.
 - Esquema de la base de datos definido.
 - Arquitectura planificada.
 
