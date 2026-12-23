@@ -10,7 +10,7 @@
 |---|-------|----------|--------------|-----------|------------|--------|
 | T0 | Contrato, Workplan y README iniciales | 2 días | 15/12/2026 | 17/12/2026 | — | Completada |
 | T1 | Entorno (WSL, librerías), API Key en Cloud Console + `02-API-SETUP.md` | 1 día | 18/12/2026 | 18/12/2026 | T0 | Completada |
-| T2 | Diseñar schema SQLite (`task_queue`, `assets`, `assets_history`) + `01-BDD.md` | 1 día | 21/12/2026 | 21/12/2026 | T0 | Pendiente |
+| T2 | Diseñar schema SQLite (`task_queue`, `assets`, `assets_history`) + `01-BDD.md` | 1 día | 22/12/2026 | 22/12/2026 | T0 | Completada |
 | T4 | Cliente HTTPS con libcurl (request, API key, códigos HTTP) | 2 días | 22/12/2026 | 23/12/2026 | T1 | Pendiente |
 | T3 | Extracción del ID desde ID suelto o URL + tests unitarios | 1 día | 28/12/2026 | 28/12/2026 | T1 | Pendiente |
 | T5 | Parseo JSON con cJSON + validación contra schema fijo + poda de campos | 2 días | 29/12/2026 | 30/12/2026 | T4 | Pendiente |
